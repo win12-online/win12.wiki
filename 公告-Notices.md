@@ -13,13 +13,11 @@
 4. 我...呃...立志要考七林，从今开始要好好学习了
 > I want to ... do something ... almost impossible, so I'm going to study very quite much more awfully hard
 
-所以我宣布计划将管理权限交给@User782Tec一段时间 (大概6月份到期末，暑假肯定要来，然后初三上还有时间，在过年之后就直接甩手了
-> So I decide plan to give admin access to @User782Tec ( some times
+所以我将有一段时间因太忙而无暇顾及项目，对此表示抱歉 (大概6月份到期末，暑假肯定要来，然后初三上还有时间，在过年之后就直接甩手了
+> So I will be too busy to take care of this project (some times),very sorry
 
-在此提前对 @User782Tec 表示非常感谢
-> Now I thank @User782Tec very quite much in advance
-至于为什么，他(她?)比较熟悉，技术也很好
-> As for why,he(she?) knows this project well
+目前暂定将合作开发权限(push权限) 交给@User782Tec 以在期间维护项目，在此提前表示非常感谢(如有意见欢迎提出)
+> Now I decide to give push access to @User782Tec to keep it working at that time, now thank he(she?) very quite much in advance (welcome to give me advice
 
-谭景元, 2023/5/5
-> Yours, Tan Jingyuan  2023/5/5
+谭景元, 2023/5/11
+> Tan Jingyuan  2023/5/11

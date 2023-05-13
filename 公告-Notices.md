@@ -17,7 +17,7 @@
 > So I will be too busy to take care of this project (some times),very sorry
 
 目前暂定将合作开发权限(push权限) 交给@User782Tec 以在期间维护项目，在此提前表示非常感谢(如有意见欢迎提出)
-> Now I decide to give push access to @User782Tec to keep it working at that time, now thank he(she?) very quite much in advance (welcome to give me advice
+> Now I decide to give push access to @User782Tec to keep it working at that time, now thank him(her?) very quite much in advance (welcome to give me advice
 
 谭景元, 2023/5/11
 > Tan Jingyuan  2023/5/11

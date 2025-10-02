@@ -1,0 +1,1 @@
+除另有声明的部分外，本Wiki的文字内容采用[CC BY-SA 4.0](https://www.qiuwenbaike.cn/wiki/Addendum:CC_BY-SA_4.0%E5%8D%8F%E8%AE%AE%E6%96%87%E6%9C%AC)授权
